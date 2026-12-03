@@ -2,7 +2,8 @@
 # Entorno virtual
 .venv/
 venv/
-
+mlflow.db
+metrics.json
 # Python
 __pycache__/
 *.py[cod]
@@ -22,6 +23,7 @@ models/*
 !models/.gitkeep
 data/*
 !data/.gitkeep
+!data/policies.csv
 
 # Configuración local de herramientas
 .vscode/
